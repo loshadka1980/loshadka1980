@@ -14,7 +14,7 @@ reference points by hand.
 
 ## Try it
 
-- **Web app:** https://modelusage-test.s3.eu-north-1.amazonaws.com/index.html
+- **Web app:** http://modelusage-test.s3-website.eu-north-1.amazonaws.com/
   (free account needed)
 - **Telegram bot:** [@otrack_overlay_bot](https://t.me/otrack_overlay_bot):
   send the map as a file and the `.gpx` track, and get the overlay back.
